@@ -658,5 +658,25 @@
     "Meeting Time": "",
     "Zoom ID": "",
     "Notes": ""
+  },
+  {
+    "Name": "Amputee BMI",
+    "Category": "App",
+    "Description": "Body mass index calculator that estimates BMI for users with missing limb segments. Calculations run on your device; no account required.",
+    "URL": "https://apps.apple.com/us/app/amputee-bmi/id6818926556",
+    "Notes": "Free iOS app by Docotia Enterprises LLC.",
+    "Meeting Day": "",
+    "Meeting Time": "",
+    "Zoom ID": ""
+  },
+  {
+    "Name": "LimbView",
+    "Category": "App",
+    "Description": "Live visual mirror and session journal for visual symmetry and motor imagery practice. Data stays on your device and the app works offline.",
+    "URL": "https://apps.apple.com/us/app/limbview/id6819884363",
+    "Notes": "Paid iOS app ($9.99) by Docotia Enterprises LLC.",
+    "Meeting Day": "",
+    "Meeting Time": "",
+    "Zoom ID": ""
   }
 ]
